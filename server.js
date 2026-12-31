@@ -13,7 +13,7 @@ const primInvites = require('./primInvites');
 const app = express();
 const PORT = Number(process.env.PORT || 10000);
 if (process.env.NODE_ENV === 'production' && !process.env.AGENT_POOL_TOKEN)
-  throw Error('Configure AGENT_POOL_TOKEN');
+  console.warn('AGENT_POOL_TOKEN ausente. Painel disponível. Para registrar agentes, configure o mesmo token no Master e nos Agentes.');
 if (
   process.env.NODE_ENV === 'production' &&
   (!process.env.ADMIN_PASSWORD || !process.env.SESSION_SECRET || !process.env.DATA_ENCRYPTION_KEY)
