@@ -1,0 +1,51 @@
+/* NEXUS MASTER — skin moderna (camadas visuais; não altera lógica ou API) */
+:root{
+  color-scheme:dark;
+  --bg:#08131b; --side:#0c1b25; --card:#10232e; --card2:#0c1b25;
+  --line:#244451; --text:#e8f4f5; --muted:#91adb2;
+  --accent:#14b8a6; --accent2:#0f9488; --ok:#42c995;
+  --bad:#ef7185; --warn:#e9b45b; --info:#55c5e8;
+}
+html{background:#08131b}
+body{background:radial-gradient(ellipse at 76% -12%,#16414a 0,transparent 42%),linear-gradient(145deg,#08131b,#0a1721 58%,#0b1d25)!important;color:var(--text)!important;font-family:Inter,"Segoe UI",system-ui,sans-serif!important}
+.windowbar{background:linear-gradient(100deg,#0c2932,#123d43 58%,#12313b)!important;border-bottom:1px solid #28616a!important;color:#e8ffff!important}
+.windowlogo{background:#b7f4e8!important;color:#07534c!important;border-radius:7px!important}
+.windowright{color:#a9f2e4!important}
+.workbench>aside{background:linear-gradient(180deg,#0d202a,#0a1822)!important;border-right:1px solid #20404b!important;box-shadow:10px 0 35px #020a0e30!important}
+.workbench .brand b{color:#e4f7f6!important;letter-spacing:.07em!important}
+.workbench .brand small{color:#77a6a8!important}
+.workbench .brandmark,.loginlogo{background:linear-gradient(135deg,#19b9a8,#176d78)!important;color:#f0fffd!important;border:1px solid #4dd6c4!important;border-radius:12px!important;box-shadow:0 8px 24px #0c9b8b30!important}
+.workbench .navgroup>span{color:#6e999e!important}
+.workbench aside .navgroup button,.workbench aside .navgroup .nav,.workbench aside .navgroup .nexus-prim-link{color:#b7d0d2!important;border-radius:9px!important;transition:background .16s,border-color .16s,color .16s!important}
+.workbench aside .navgroup button:hover,.workbench aside .navgroup button.active,.workbench aside .navgroup .nav:hover,.workbench aside .navgroup .nav.active,.workbench aside .navgroup .nexus-prim-link:hover{background:#143640!important;border-color:#28616a!important;color:#eafffc!important;box-shadow:inset 3px 0 #22c7b5!important}
+.workbench>aside .logout{color:#f0a5ad!important;border-color:#24414a!important}
+.workbench>aside .sidefoot{color:#719398!important;border-color:#20404b!important}
+.workbench>main{background:transparent!important;color:var(--text)!important}
+.top{border-bottom:1px solid #1d3c47!important}
+.top h1{color:#e9fbfa!important;letter-spacing:-.035em!important}
+.top p,.muted{color:var(--muted)!important}
+.system-label{color:#a0c5c6!important}.system-label i{background:#42d6aa!important;box-shadow:0 0 12px #42d6aa80!important}
+.card,.layout .stat,.layout .panel,.layout .help{background:linear-gradient(155deg,#122a35,#0e202a)!important;border:1px solid #254b56!important;border-radius:15px!important;color:var(--text)!important;box-shadow:0 12px 34px #020b1030!important}
+.card:hover,.botcard:hover{border-color:#327b7d!important}
+.botmeta{background:#0a1a23!important;border:1px solid #21424c!important;border-radius:11px!important}
+.botmeta small,.layout .stat span,.layout .stat small,.layout .panel p,.layout .help p{color:#8eafb3!important}
+input,textarea,select,.layout input,.layout select{background:#091a23!important;color:#e7f5f4!important;border:1px solid #2a505a!important;border-radius:9px!important}
+input::placeholder,textarea::placeholder{color:#6f9298!important}
+input:focus,textarea:focus,select:focus{border-color:#21bbaa!important;box-shadow:0 0 0 3px #14b8a626!important}
+button,.btn,.layout button{background:linear-gradient(135deg,#13a99b,#117c83)!important;color:#f1fffd!important;border:1px solid #2bc8b6!important;border-radius:9px!important;box-shadow:0 5px 14px #061a1d45!important;transition:filter .16s,transform .16s!important}
+button:hover,.layout button:hover{filter:brightness(1.12)!important;transform:translateY(-1px)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #70e8d9!important;outline-offset:2px!important}
+.secondary,.ghost{background:#193744!important;border:1px solid #35616b!important;color:#d7eeee!important}
+.danger,.layout button.danger{background:linear-gradient(135deg,#b94d61,#87394d)!important;border-color:#d36b7c!important;color:#fff!important}
+.ok{background:linear-gradient(135deg,#16865f,#116b55)!important;border-color:#2eaa7d!important}
+.warn{background:linear-gradient(135deg,#a66d25,#80511e)!important;border-color:#d69a43!important}
+.badge{border:1px solid transparent!important}.online{background:#103c32!important;color:#83f0c4!important;border-color:#226d59!important}.offline{background:#451f2a!important;color:#ffb7c0!important;border-color:#783646!important}.pending{background:#49371b!important;color:#ffdb91!important;border-color:#80602a!important}
+.statusline,.event,.serverrow{border-color:#1d3c47!important}
+pre{background:#06131a!important;border:1px solid #20404b!important;color:#a8efd5!important}
+.modal-overlay{background:#020b10d9!important;backdrop-filter:blur(9px)!important}.modal-shell{background:linear-gradient(155deg,#12303a,#0c202a)!important;border:1px solid #32616a!important;color:var(--text)!important}
+.modal-close{background:#1b414a!important}
+#toast{background:#124b4d!important;border:1px solid #36b8a9!important;color:#eafffc!important}
+.statusbar{background:#091922!important;border-top:1px solid #20434d!important;color:#83a8ac!important}.statusbar span{border-color:#1d3c47!important}
+.layout .topbar{border-color:#244651!important}.layout .topbar h1,.layout .panel h2,.layout .prim-card h3{color:#e5f7f5!important}.layout .prim-card{background:#0d202a!important;border:1px solid #254b56!important}.layout .ids{background:#091a23!important;border-color:#254b56!important}.layout .id-row span,.layout .field{color:#a4c1c3!important}.layout .id-row code{color:#c5f2eb!important}
+.layout .status.approved{background:#123c31!important;color:#8de9bf!important}.layout .status.pending{background:#49371b!important;color:#ffdc98!important}.layout .help-icon{background:#17434a!important;color:#9cf2e4!important}.layout #msg:not(:empty){background:#123640!important;color:#b7f6eb!important}.layout #msg.error{background:#48232c!important;color:#ffb8c1!important}
+@media(max-width:720px){.workbench>aside{background:#0d202a!important;border-color:#20404b!important}.workbench .navgroup{gap:4px!important}.workbench aside .navgroup button,.workbench aside .navgroup .nexus-prim-link{background:#102b35!important;border:1px solid #244b55!important}.statusbar{font-size:9px!important}.statusbar span{padding:5px 7px!important}}

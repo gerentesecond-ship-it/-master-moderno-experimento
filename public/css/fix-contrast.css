@@ -1,0 +1,14 @@
+/* Correções de contraste e navegação do Master. */
+html,body{background:#10151c!important;color:#eff5fb!important}
+.workbench>main{background:#101923!important;color:#eff5fb!important}
+.workbench .card,.workbench .card h1,.workbench .card h2,.workbench .card h3,.workbench .card p,.workbench .card label{color:#eff5fb!important}
+.workbench .muted,.workbench .card .muted{color:#b2c1cf!important}
+.workbench>aside{background:#151e29!important;border-right:1px solid #354656!important;overflow-y:auto!important;overflow-x:hidden!important;max-height:calc(100vh - 60px)!important}
+.workbench .brand b{color:#f0f6fc!important}.workbench .brand small{color:#a6b8c8!important}
+.workbench aside .navgroup button,.workbench aside .navgroup .nexus-prim-link{color:#d5e1eb!important}
+.workbench aside .navgroup button:hover,.workbench aside .navgroup button.active,.workbench aside .navgroup .nexus-prim-link:hover{background:#263b4d!important;border-color:#41627a!important;color:#fff!important}
+.workbench aside .navgroup>span{color:#91a6b8!important}
+.workbench input,.workbench textarea,.workbench select{background:#101923!important;color:#f3f7fb!important;border-color:#42586b!important}
+.workbench input::placeholder,.workbench textarea::placeholder{color:#9aabba!important}
+.workbench .modal-shell{background:#1c2733!important;color:#eff5fb!important}
+@media(max-width:720px){.workbench>aside{max-height:none!important;overflow:visible!important}.workbench .navgroup{overflow-x:auto!important;flex-wrap:nowrap!important}.workbench aside .navgroup button,.workbench aside .navgroup .nexus-prim-link{flex:0 0 auto!important;white-space:nowrap!important}}
